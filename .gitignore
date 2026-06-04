@@ -1,0 +1,5 @@
+node_modules/
+*.docx
+*.zip
+decode_qr.html
+server.js
